@@ -1,0 +1,6 @@
+ip,mac,name,vlan,always_on
+10.10.10.1,AA:BB:CC:00:00:01,opnsense,10,yes
+10.10.10.2,AA:BB:CC:00:00:02,gs308e,10,yes
+10.10.20.10,AA:BB:CC:00:00:10,dc01,20,yes
+10.10.20.20,AA:BB:CC:00:00:20,gitlab,20,no
+10.10.20.25,AA:BB:CC:00:00:25,wazuh,20,yes
